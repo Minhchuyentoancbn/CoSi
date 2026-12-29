@@ -1,0 +1,91 @@
+{
+  "model": {
+    "id": "GSAI-ML/LLaDA-8B-Instruct",
+    "revision": "08b83a6feb34df1a6011b80c3c00c7563e963b07",
+    "lora_rank": 64,
+    "lora_alpha": 128,
+    "targets": ".*\\.transformer\\.blocks\\.[0-9]+\\.(q_proj|k_proj|v_proj|attn_out|ff_proj|up_proj|ff_out)$",
+    "gradient_checkpointing": true
+  },
+  "decode": {
+    "gen_length": 512,
+    "block_length": 32,
+    "steps": 512,
+    "stop_at_eos": true,
+    "defer_stop_tokens": true
+  },
+  "tasks": {
+    "math": {
+      "data_dir": "data/multidomain",
+      "source_repo": "meta-math/MetaMathQA",
+      "max_prompt_tokens": 512
+    },
+    "code": {
+      "data_dir": "data/multidomain",
+      "source_repo": "PACS OpenCoder archive",
+      "max_prompt_tokens": 512
+    },
+    "summary": {
+      "data_dir": "data/multidomain",
+      "source_repo": "abisee/cnn_dailymail",
+      "max_prompt_tokens": 1536
+    },
+    "spider": {
+      "data_dir": "data/spider",
+      "source_repo": "SEU-COIN/C3",
+      "max_prompt_tokens": 1536,
+      "decode": {
+        "gen_length": 256,
+        "steps": 256
+      }
+    }
+  },
+  "multidomain": {
+    "name": "multidomain",
+    "recipe": {
+      "world_size": 8,
+      "accumulation": 2,
+      "lr": 2e-05,
+      "min_lr": 2e-06,
+      "weight_decay": 0.0,
+      "warmup_ratio": 0.05,
+      "max_grad_norm": 1.0
+    },
+    "tasks": {
+      "math": {
+        "id": "metamath_gsm",
+        "config": "math",
+        "epochs": 1,
+        "train_count": 5000,
+        "test_count": 1319,
+        "metric": "gsm8k_last_number_exact"
+      },
+      "code": {
+        "id": "code_acquisition",
+        "config": "code",
+        "epochs": 2,
+        "train_count": 2456,
+        "test_count": 164,
+        "metric": "python_syntax",
+        "execution": true
+      },
+      "cnn_dailymail": {
+        "id": "cnn_dailymail",
+        "config": "summary",
+        "epochs": 1,
+        "train_count": 5000,
+        "test_count": 1000,
+        "metric": "rouge_l",
+        "eval_ids": "data/multidomain/cnn_dailymail/eval_ids.json",
+        "eval_count": 500
+      }
+    },
+    "orders": {
+      "order_b": [
+        "math",
+        "code",
+        "cnn_dailymail"
+      ]
+    }
+  }
+}

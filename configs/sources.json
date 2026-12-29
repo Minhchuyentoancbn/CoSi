@@ -1,0 +1,68 @@
+{
+  "multidomain": {
+    "MetaMathQA-395K.json": {
+      "url": "https://huggingface.co/datasets/meta-math/MetaMathQA/resolve/aa4f34d3d2d3231299b5b03d9b3e5a20da45aa18/MetaMathQA-395K.json",
+      "sha256": "fb39a5d8c05c042ece92eae37dfd5ea414a5979df2bf3ad3b86411bef8205725"
+    },
+    "gsm8k_test.parquet": {
+      "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/main/test-00000-of-00001.parquet",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+    },
+    "humaneval_test.parquet": {
+      "url": "https://huggingface.co/datasets/openai/openai_humaneval/resolve/7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544/openai_humaneval/test-00000-of-00001.parquet",
+      "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6"
+    },
+    "mbpp_sanitized_test.parquet": {
+      "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/sanitized/test-00000-of-00001.parquet",
+      "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850"
+    },
+    "cnn_test.parquet": {
+      "url": "https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/3.0.0/test-00000-of-00001.parquet",
+      "sha256": "04e322d2634a96dba76bf9a6294fbbe48e0b36abeae43f13d86ba2c3bebffe4e"
+    },
+    "cnn_train_0.parquet": {
+      "url": "https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/3.0.0/train-00000-of-00003.parquet",
+      "sha256": "a56093836f6283ceac48128515f6c87ade70abb11aec31d23a176c4d90ae1736"
+    },
+    "cnn_train_1.parquet": {
+      "url": "https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/3.0.0/train-00001-of-00003.parquet",
+      "sha256": "7549c4f8f43c15750f4103aa3ec2966be1f3a51a990e60d97e3a1bac79f8802e"
+    },
+    "cnn_train_2.parquet": {
+      "url": "https://huggingface.co/datasets/abisee/cnn_dailymail/resolve/96df5e686bee6baa90b8bee7c28b81fa3fa6223d/3.0.0/train-00002-of-00003.parquet",
+      "sha256": "ef3b5a190df25ac99592b802f070e244251553b78a5157a0c88fa19d8ef1a13b"
+    },
+    "opencoder2505.jsonl": {
+      "url": "https://anonymous.4open.science/api/repo/pacs-FB4E/file/data/opencoder2505.jsonl",
+      "sha256": "2192c301042293bdb7f33ba4b89f187b41f2532b0960751b0ffd0d0527ea54b3"
+    }
+  },
+  "spider": {
+    "spider.zip": {
+      "url": "https://drive.usercontent.google.com/download?id=1403EGqzIDoHMdQF4c9Bkyl7dZLZ5Wt6J&export=download&confirm=t",
+      "sha256": "00636695dabed6b5f4b8328a16b13e069a2f16591d5efcce57660669c85b121b"
+    },
+    "c3.zip": {
+      "url": "https://codeload.github.com/SEU-COIN/C3/zip/3a1653ef38a29f89ff96b8490f2033c5ca738324",
+      "sha256": "373129de1e3b63c4d4087b5fd27279cebd51c5c8fe517ed0a17867189158d25e"
+    },
+    "exec_eval.py": {
+      "url": "https://raw.githubusercontent.com/taoyds/test-suite-sql-eval/e97acc546ecbee8fa27fa8dbf025ef61493a876c/exec_eval.py",
+      "sha256": "29d034db28904490c28037537a14fbb0150b6e86cef0049076c0511d6b6b77f7"
+    },
+    "parse.py": {
+      "url": "https://raw.githubusercontent.com/taoyds/test-suite-sql-eval/e97acc546ecbee8fa27fa8dbf025ef61493a876c/parse.py",
+      "sha256": "ef04211a6e1c1e142571157f5c1999613e3451084c044083b2de1977f1f622c5"
+    }
+  },
+  "multidomain_checksums": {
+    "cnn_dailymail/eval_ids.json": "459edc0d385e9279a26c519688ae9f2b23c409fa01afdbc275a298e21689bc72",
+    "cnn_dailymail/test.jsonl": "a9c1e62a47ae990d2730f1cda4b476c60d4c2b747620b1fd7df2dc4c02633db7",
+    "cnn_dailymail/train.jsonl": "7bccf92a059baada61ce745af80b8c7369e5ed86bdb3231e431207fbd2a984f8",
+    "code_acquisition/execution_tests.jsonl": "3f0e2ffbf8a86fa6bafd85e5c37a2847cafa209b4046894ba9225efdfc3b1858",
+    "code_acquisition/test.jsonl": "b01fa05ad95fb8b9712ecc7b534ebb6dd5835816b6c1663e27560e8d74a4f168",
+    "code_acquisition/train.jsonl": "30d67dd5ad5101ebcf4eb247b5f3b4361528abc884786868c560c5518d2973f4",
+    "metamath_gsm/test.jsonl": "d60ff9701608d0f8bb87b1b6193060e4ffcce4ee17cab3e12a24eb2e0fce4530",
+    "metamath_gsm/train.jsonl": "d1645b0269be2e06690d6dff5534094c132b4c4b4ba3aed14e5caecbe4fb9067"
+  }
+}
