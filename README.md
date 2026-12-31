@@ -8,7 +8,7 @@ This repository supports CoSi, sequential fine-tuning (SeqFT), and experience re
 
 ![CoSi method overview showing corrective trajectory mining and selector confidence matching](assets/cosi-method-overview.svg)
 
-[Project Page](https://minhchuyentoancbn.github.io/CoSi-Project/) · [Quick start](#quick-start) · [Experiments](#experiments) · [Benchmarks](#benchmarks) · [Method](#method) · [Results](#results) · [Tests](#tests) · [License](#license)
+[Paper (arXiv)](https://arxiv.org/abs/2612.47477) · [Project Page](https://minhchuyentoancbn.github.io/CoSi-Project/) · [Quick start](#quick-start) · [Experiments](#experiments) · [Benchmarks](#benchmarks) · [Method](#method) · [Results](#results) · [Tests](#tests) · [License](#license)
 
 ## Quick start
 
